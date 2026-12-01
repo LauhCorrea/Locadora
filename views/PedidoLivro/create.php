@@ -14,6 +14,10 @@
 
     <script src="../../js/color-modes.js"></script>
     <link href="../../css/bootstrap.min.css" rel="stylesheet" />
+    <meta name="theme-color" content="#712cf9" />
+    <link href="../../css/dashboard.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="../../css/bootstrap.min.css" rel="stylesheet" />
     <link href="../../css/dashboard.css" rel="stylesheet" />
 </head>
 
@@ -121,8 +125,8 @@
                                     </td>
                                     <td>
                                         
-                                        <a  href="destroy.php?idPedido=<?= $PedidoLivro->getPedido()->getId_Pedido() ?>&idLivro=<?= $PedidoLivro->getLivro()->getId() ?>">   
-                                            Excluir
+                                        <a class="link-danger" href="destroy.php?idPedido=<?= $PedidoLivro->getPedido()->getId_Pedido() ?>&idLivro=<?= $PedidoLivro->getLivro()->getId() ?>">   
+                                         <i class="bi bi-trash3"></i>
                                         </a>
                                     </td>
                                 </tr>
