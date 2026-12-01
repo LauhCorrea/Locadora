@@ -119,7 +119,13 @@
                                     <td>
                                         <?= $PedidoLivro->getLivro()->getTitulo() ?>
                                     </td>
-
+                                    <td>
+                                        
+                                        <a  href="destroy.php?idPedido=<?= $PedidoLivro->getPedido()->getId_Pedido() ?>&idLivro=<?= $PedidoLivro->getLivro()->getId() ?>">   
+                                            Excluir
+                                        </a>
+                                    </td>
+                                </tr>
                                     
                             <?php endforeach; ?>
                         </tbody>

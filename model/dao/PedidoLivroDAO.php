@@ -68,7 +68,7 @@
         public function destroy($idPedido, $idLivro) {
             try {
                 $query = BD::getConexao()->prepare(
-                    "DELETE FROM PedidoLivro
+                    "DELETE FROM pedido_has_livro1
                     WHERE Pedido_id_Pedido = :i and Livro_id_Livro = :l"
                 );
 

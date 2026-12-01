@@ -1,15 +1,17 @@
 <?php
-    require "../../autoload.php";
+require "../../autoload.php";
 
-    //coletar o valor do ID pela URL
-    $id = $_GET['idPedido'];
+// Coletar os valores enviados pela URL
+$idPedido = $_GET['idPedido'];
+$idLivro = $_GET['idLivro'];
 
-    //instanciar um objeto da classe PedidoDAO
-    $dao = new PedidoLivroDAO();
+// Instanciar o DAO
+$dao = new PedidoLivroDAO();
 
-    //invocar o método para excluir
-    $dao->destroy ($id);
+// Excluir o livro do pedido
+$dao->destroy($idPedido, $idLivro);
 
-    //redirecionar para index
-    header('Location: create.php?id=' . $_POST['idPedido']);
+// Redirecionar para a página de cadastro
+header('Location: create.php?id=' . $idPedido);
+exit;
 ?>
